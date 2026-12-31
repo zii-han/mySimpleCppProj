@@ -46,15 +46,33 @@ public:
     }
     int pangkatkan(int x, int y)
     {
-        int hasil = x;
-        for(int i = 1; i < y; y--) {
-            hasil = hasil*x;
+        long long hasil = x;
+        for (int i = 1; i < y; i++)
+        {
+            hasil *= x;
         }
         std::cout << "Hasil : " << hasil << std::endl;
         return 0;
     }
-    int pecahText(string text) {
-        // nanti ajah, mau turu
+    void pecahText(std::string text)
+    {
+        std::string temp = "";
+        for (int h = 0; h < text.length(); h++)
+        {
+            for (int i = 0; i < panjangData; i++)
+            {
+                if (text[h] != dataChar[i])
+                {
+                    std::cout << temp << dataChar[i] << std::endl;
+                }
+                else
+                {
+                    temp += dataChar[i];
+                    std::cout << temp << std::endl;
+                    break;
+                }
+            }
+        }
     }
 };
 

@@ -5,7 +5,7 @@ using namespace std;
 int main() {
     simpleMathLibraryProj mulai;
     int angka;
-    //string text;
+    string text;
 
     cout << "Cek Prima" << std::endl;
     cout << "Masukkan Angka : ";
@@ -31,14 +31,15 @@ int main() {
     mulai.pangkatkan(basis, pangkat);
     cout << std::endl;
 
-    /*
     // pecahText
     cout << "Brute pecahText" << std::endl;
     cout << "Masukkan Text(jangan kepanjangan ya :> ) : ";
-    cin >> text;
+    std::cin.ignore();
+    getline(cin, text);
     mulai.pecahText(text);
     cout << std::endl;
-    */
+
+    cout << "Program Finished" << std::endl;
 
     return 0;
 }
